@@ -6,47 +6,31 @@
   "nav": {
     "home": "Início",
     "blog": "Blog",
-    "projects": "Projetos",
     "openCommandPalette": "Abrir command palette",
     "toggleTheme": "Alternar tema",
     "toggleLanguage": "Trocar idioma"
   },
   "hero": {
-    "name": "Bertoldo Klinger",
-    "title": "Engenheiro de Software na CarltonOne",
-    "currentlyAt": "Atualmente na",
-    "company": "CarltonOne",
-    "primaryCta": "Falar comigo",
-    "secondaryCta": "Ver trabalhos"
-  },
-  "about": {
-    "eyebrow": "Sobre",
-    "heading": "Engenheiro focado em confiabilidade e ritmo.",
-    "body": "Construo sistemas de pagamento que continuam funcionando quando os serviços ao redor falham. Na CarltonOne, trabalho na orquestração de pagamentos de uma plataforma global de recompensas, principalmente com TypeScript, NestJS e Kafka.",
+    "heading": "Eu sou {name}",
+    "title": "Engenheiro de Software na <company>CarltonOne</company>",
+    "intro": "Construo sistemas de pagamento que continuam funcionando quando os serviços ao redor falham. Na CarltonOne, trabalho na orquestração de pagamentos de uma plataforma global de recompensas, principalmente com TypeScript, NestJS e Kafka.",
     "focus": "Escrevo aqui sobre arquitetura de software, confiabilidade e desenvolvimento com ferramentas de IA. Trabalho remotamente de São Luís, Brasil."
   },
   "timeline": {
-    "eyebrow": "Carreira",
-    "heading": "Onde estive, onde estou.",
+    "heading": "Experiência",
     "present": "Presente",
-    "now": "Agora",
     "remote": "Remoto",
     "location": {
       "ontarioCanada": "Ontário, Canadá",
       "saoLuisBrazil": "São Luís, Brasil",
       "brazil": "Brasil"
-    },
-    "stack": "Stack"
+    }
   },
   "projects": {
-    "eyebrow": "Trabalhos selecionados",
-    "heading": "Projetos",
-    "viewProject": "Ver projeto",
-    "viewSource": "Ver código"
+    "heading": "Projetos"
   },
   "stack": {
-    "eyebrow": "Stack",
-    "heading": "Ferramentas que uso.",
+    "heading": "Stack e certificações",
     "groups": {
       "languages": "Linguagens",
       "backend": "Backend",
@@ -60,12 +44,10 @@
     }
   },
   "contact": {
-    "eyebrow": "Contato",
-    "heading": "Vamos conversar.",
-    "body": "Melhor por email ou LinkedIn. Estou sempre aberto a boas conversas sobre sistemas distribuídos, AWS e engenharia com IA.",
+    "heading": "Contato",
     "copyEmail": "Copiar email",
     "emailCopied": "Copiado",
-    "openEmail": "Enviar email",
+    "openEmail": "Email",
     "linkedin": "LinkedIn",
     "github": "GitHub"
   },
@@ -98,7 +80,6 @@
     "publishedOn": "Publicado em"
   },
   "footer": {
-    "rights": "Todos os direitos reservados.",
-    "builtWith": "Feito com Next.js, hospedado na Vercel."
+    "rights": "Todos os direitos reservados."
   }
 }

@@ -45,7 +45,7 @@ src/
     sitemap.ts
     robots.ts
   components/
-    sections/           # hero, about, timeline, projects, stack, contact
+    sections/           # hero, timeline, projects, stack, contact
     providers/          # theme + command palette
     ui/                 # shadcn primitives
   i18n/                 # routing, navigation, request config

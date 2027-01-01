@@ -1,6 +1,5 @@
 import type { Metadata } from "next"
 import { getTranslations, setRequestLocale } from "next-intl/server"
-import { About } from "@/components/sections/about"
 import { Contact } from "@/components/sections/contact"
 import { Hero } from "@/components/sections/hero"
 import { Projects } from "@/components/sections/projects"
@@ -32,7 +31,6 @@ export default async function HomePage({
   return (
     <>
       <Hero />
-      <About />
       <Timeline />
       <Projects />
       <Stack />

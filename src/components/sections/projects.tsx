@@ -10,7 +10,7 @@ export function Projects() {
   if (!hasProjects(projects)) return null
 
   return (
-    <Section id="projects" eyebrow={t("eyebrow")} heading={t("heading")}>
+    <Section id="projects" heading={t("heading")}>
       <ul className="flex flex-col">
         {projects.map((project) => {
           const description =

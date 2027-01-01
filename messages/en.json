@@ -6,47 +6,31 @@
   "nav": {
     "home": "Home",
     "blog": "Blog",
-    "projects": "Projects",
     "openCommandPalette": "Open command palette",
     "toggleTheme": "Toggle theme",
     "toggleLanguage": "Switch language"
   },
   "hero": {
-    "name": "Bertoldo Klinger",
-    "title": "Software Engineer at CarltonOne",
-    "currentlyAt": "Currently at",
-    "company": "CarltonOne",
-    "primaryCta": "Get in touch",
-    "secondaryCta": "View work"
-  },
-  "about": {
-    "eyebrow": "About",
-    "heading": "Engineer focused on reliability and pace.",
-    "body": "I build payment systems that keep working when the services around them fail. At CarltonOne, I work on the payment orchestration behind a global rewards platform, mostly with TypeScript, NestJS and Kafka.",
+    "heading": "I'm {name}",
+    "title": "Software Engineer at <company>CarltonOne</company>",
+    "intro": "I build payment systems that keep working when the services around them fail. At CarltonOne, I work on the payment orchestration behind a global rewards platform, mostly with TypeScript, NestJS and Kafka.",
     "focus": "I write here about software architecture, reliability and building with AI tools. I work remotely from São Luís, Brazil."
   },
   "timeline": {
-    "eyebrow": "Career",
-    "heading": "Where I've been, where I am.",
+    "heading": "Work",
     "present": "Present",
-    "now": "Now",
     "remote": "Remote",
     "location": {
       "ontarioCanada": "Ontario, Canada",
       "saoLuisBrazil": "São Luís, Brazil",
       "brazil": "Brazil"
-    },
-    "stack": "Stack"
+    }
   },
   "projects": {
-    "eyebrow": "Selected work",
-    "heading": "Projects",
-    "viewProject": "View project",
-    "viewSource": "View source"
+    "heading": "Projects"
   },
   "stack": {
-    "eyebrow": "Stack",
-    "heading": "Tools I reach for.",
+    "heading": "Stack & certifications",
     "groups": {
       "languages": "Languages",
       "backend": "Backend",
@@ -60,12 +44,10 @@
     }
   },
   "contact": {
-    "eyebrow": "Contact",
-    "heading": "Let's talk.",
-    "body": "Best reached by email or LinkedIn. I'm always open to interesting conversations about distributed systems, AWS, and engineering with AI.",
+    "heading": "Contact",
     "copyEmail": "Copy email",
     "emailCopied": "Copied",
-    "openEmail": "Email me",
+    "openEmail": "Email",
     "linkedin": "LinkedIn",
     "github": "GitHub"
   },
@@ -98,7 +80,6 @@
     "publishedOn": "Published"
   },
   "footer": {
-    "rights": "All rights reserved.",
-    "builtWith": "Built with Next.js, deployed on Vercel."
+    "rights": "All rights reserved."
   }
 }
