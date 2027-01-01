@@ -31,7 +31,9 @@ export function LocaleToggle() {
       className="h-8 gap-1 px-2 font-mono text-xs uppercase tracking-wider text-muted-foreground hover:text-foreground"
     >
       <span className={locale === "en" ? "text-foreground" : ""}>EN</span>
-      <span className="text-muted-foreground/40">/</span>
+      <span aria-hidden className="text-muted-foreground/40">
+        /
+      </span>
       <span className={locale === "pt" ? "text-foreground" : ""}>PT</span>
     </Button>
   )

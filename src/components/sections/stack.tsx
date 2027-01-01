@@ -6,27 +6,15 @@ export function Stack() {
   const t = useTranslations("stack")
 
   return (
-    <Section id="stack" eyebrow={t("eyebrow")} heading={t("heading")}>
-      <dl className="grid grid-cols-1 gap-y-8 sm:grid-cols-[10rem_1fr]">
+    <Section id="stack" heading={t("heading")}>
+      <dl className="grid grid-cols-1 gap-x-6 text-sm sm:grid-cols-[11rem_1fr] sm:gap-y-3">
         {stack.map((group) => (
-          <div
-            key={group.id}
-            className="contents"
-          >
-            <dt className="font-mono text-xs uppercase tracking-widest text-muted-foreground sm:pt-0.5">
+          <div key={group.id} className="contents">
+            <dt className="text-muted-foreground">
               {t(`groups.${group.id}`)}
             </dt>
-            <dd>
-              <ul className="flex flex-wrap gap-1.5">
-                {group.items.map((item) => (
-                  <li
-                    key={item}
-                    className="rounded-md border border-border px-2 py-1 text-xs text-foreground"
-                  >
-                    {item}
-                  </li>
-                ))}
-              </ul>
+            <dd className="mb-3 text-foreground sm:mb-0">
+              {group.items.join(" · ")}
             </dd>
           </div>
         ))}

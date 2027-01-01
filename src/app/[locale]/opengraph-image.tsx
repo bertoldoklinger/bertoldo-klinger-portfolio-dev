@@ -12,76 +12,33 @@ export const contentType = "image/png"
 export default async function OpenGraphImage({
   params,
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }) {
-  const t = await getTranslations({
-    locale: params.locale,
-    namespace: "hero",
-  })
+  const { locale } = await params
+  const t = await getTranslations({ locale, namespace: "hero" })
+  const title = t.markup("title", { company: (chunks) => chunks })
 
   return new ImageResponse(
     <div
       style={{
         height: "100%",
         width: "100%",
-        background: "#000000",
+        background: "#080808",
         display: "flex",
         flexDirection: "column",
-        justifyContent: "space-between",
-        padding: "80px",
-        fontFamily: "system-ui",
-        color: "#ffffff",
+        justifyContent: "center",
+        padding: "96px",
+        color: "#f2f2f2",
       }}
     >
-      <div
-        style={{
-          display: "flex",
-          alignItems: "center",
-          gap: "12px",
-          fontFamily: "monospace",
-          fontSize: "20px",
-          color: "#a3a3a3",
-          letterSpacing: "0.1em",
-          textTransform: "uppercase",
-        }}
-      >
-        bertoldoklinger
+      <div style={{ fontSize: "92px", letterSpacing: "-0.03em" }}>
+        {site.name}
       </div>
-
-      <div style={{ display: "flex", flexDirection: "column", gap: "24px" }}>
-        <div
-          style={{
-            fontSize: "92px",
-            fontWeight: 500,
-            letterSpacing: "-0.03em",
-            lineHeight: 1,
-          }}
-        >
-          {site.name}
-        </div>
-        <div
-          style={{
-            fontSize: "36px",
-            color: "#a3a3a3",
-            letterSpacing: "-0.01em",
-            lineHeight: 1.3,
-          }}
-        >
-          <span style={{ color: "#ffffff" }}>{t("title")}</span> · {t("tagline")}
-        </div>
+      <div style={{ marginTop: "24px", fontSize: "38px", color: "#a3a3a3" }}>
+        {title}
       </div>
-
-      <div
-        style={{
-          display: "flex",
-          alignItems: "center",
-          gap: "8px",
-          fontSize: "18px",
-          color: "#737373",
-          fontFamily: "monospace",
-        }}
-      >
-        bertoldoklinger.vercel.app
+      <div style={{ marginTop: "96px", fontSize: "24px", color: "#a3a3a3" }}>
+        {new URL(site.url).host}
       </div>
     </div>,
     { ...size },

@@ -1,57 +1,43 @@
 {
   "metadata": {
     "title": "Bertoldo Klinger — Software Engineer",
-    "description": "Software engineer focused on building scalable web systems and resilient distributed services on AWS. Currently at CarltonOne, remote from Brazil."
+    "description": "I build payment systems that keep working when the services around them fail."
   },
   "nav": {
     "home": "Home",
     "blog": "Blog",
-    "projects": "Projects",
     "openCommandPalette": "Open command palette",
     "toggleTheme": "Toggle theme",
     "toggleLanguage": "Switch language"
   },
   "hero": {
-    "name": "Bertoldo Klinger",
-    "title": "Software Engineer",
-    "tagline": "Building reliable distributed systems and product UIs.",
-    "currentlyAt": "Currently at",
-    "company": "CarltonOne",
-    "remoteFrom": "Remote from Brazil",
-    "primaryCta": "Get in touch",
-    "secondaryCta": "View work"
-  },
-  "about": {
-    "eyebrow": "About",
-    "heading": "Engineer focused on reliability and pace.",
-    "body": "I build scalable web systems and resilient distributed services on AWS — TypeScript, NestJS, Postgres, Redis — with observability (OpenTelemetry, SigNoz) and resilience patterns (circuit breakers, retries) baked in. I leverage modern AI-assisted dev workflows (Cursor, Claude Code, MCP) to ship faster without compromising architectural integrity.",
-    "highlight": "Recent work contributed to a historical NPS of 79."
+    "heading": "I'm {name}",
+    "title": "Software Engineer at <company>CarltonOne</company>",
+    "intro": "I build payment systems that keep working when the services around them fail. At CarltonOne, I work on the payment orchestration behind a global rewards platform, mostly with TypeScript, NestJS and Kafka.",
+    "focus": "I write here about software architecture, reliability and building with AI tools. I work remotely from São Luís, Brazil."
   },
   "timeline": {
-    "eyebrow": "Career",
-    "heading": "Where I've been, where I am.",
+    "heading": "Work",
     "present": "Present",
-    "now": "Now",
     "remote": "Remote",
     "location": {
       "ontarioCanada": "Ontario, Canada",
       "saoLuisBrazil": "São Luís, Brazil",
       "brazil": "Brazil"
-    },
-    "stack": "Stack"
+    }
   },
   "projects": {
-    "eyebrow": "Selected work",
-    "heading": "Projects",
-    "viewProject": "View project",
-    "viewSource": "View source"
+    "heading": "Projects"
+  },
+  "books": {
+    "heading": "Books"
   },
   "stack": {
-    "eyebrow": "Stack",
-    "heading": "Tools I reach for.",
+    "heading": "Stack & certifications",
     "groups": {
       "languages": "Languages",
       "backend": "Backend",
+      "frontend": "Frontend",
       "cloud": "Cloud & DevOps",
       "data": "Data",
       "observability": "Observability & resilience",
@@ -61,12 +47,10 @@
     }
   },
   "contact": {
-    "eyebrow": "Contact",
-    "heading": "Let's talk.",
-    "body": "Best reached by email or LinkedIn. I'm always open to interesting conversations about distributed systems, AWS, and engineering with AI.",
+    "heading": "Contact",
     "copyEmail": "Copy email",
     "emailCopied": "Copied",
-    "openEmail": "Email me",
+    "openEmail": "Email",
     "linkedin": "LinkedIn",
     "github": "GitHub"
   },
@@ -96,10 +80,11 @@
     "description": "Notes on engineering, distributed systems, and the craft.",
     "empty": "Nothing here yet. Check back soon.",
     "backToBlog": "Back to writing",
-    "publishedOn": "Published"
+    "publishedOn": "Published",
+    "seeAll": "See all",
+    "languageNotice": "This post is in English."
   },
   "footer": {
-    "rights": "All rights reserved.",
-    "builtWith": "Built with Next.js, deployed on Vercel."
+    "rights": "All rights reserved."
   }
 }

@@ -19,7 +19,7 @@ import "../globals.css"
 export const viewport: Viewport = {
   themeColor: [
     { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#000000" },
+    { media: "(prefers-color-scheme: dark)", color: "#080808" },
   ],
 }
 
@@ -42,21 +42,6 @@ export async function generateMetadata({
       template: `%s — ${site.name}`,
     },
     description: t("description"),
-    alternates: {
-      canonical: "/",
-      languages: {
-        en: "/",
-        pt: "/pt",
-      },
-    },
-    openGraph: {
-      type: "website",
-      locale,
-      url: site.url,
-      title: t("title"),
-      description: t("description"),
-      siteName: site.name,
-    },
     twitter: {
       card: "summary_large_image",
       title: t("title"),
@@ -101,7 +86,7 @@ export default async function LocaleLayout({
             <TooltipProvider delay={150}>
               <CommandPaletteProvider>
                 <Nav />
-                <main className="mx-auto w-full max-w-3xl px-6">{children}</main>
+                <main className="mx-auto w-full max-w-2xl px-6">{children}</main>
                 <Footer />
                 <CommandPalette />
               </CommandPaletteProvider>

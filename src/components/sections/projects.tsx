@@ -1,14 +1,16 @@
 import { ArrowUpRight } from "lucide-react"
 import { useLocale, useTranslations } from "next-intl"
 import { Section } from "@/components/sections/section"
-import { projects } from "@/lib/data/projects"
+import { hasProjects, projects } from "@/lib/data/projects"
 
 export function Projects() {
   const t = useTranslations("projects")
   const locale = useLocale()
 
+  if (!hasProjects(projects)) return null
+
   return (
-    <Section id="projects" eyebrow={t("eyebrow")} heading={t("heading")}>
+    <Section id="projects" heading={t("heading")}>
       <ul className="flex flex-col">
         {projects.map((project) => {
           const description =
