@@ -5,7 +5,9 @@ import { Hero } from "@/components/sections/hero"
 import { Projects } from "@/components/sections/projects"
 import { Stack } from "@/components/sections/stack"
 import { Timeline } from "@/components/sections/timeline"
-import { pageMetadata } from "@/lib/seo"
+import { Writing } from "@/components/sections/writing"
+import { getRecentPosts } from "@/lib/blog"
+import { pageMetadata, toLocale } from "@/lib/seo"
 
 export async function generateMetadata({
   params,
@@ -27,11 +29,13 @@ export default async function HomePage({
 }) {
   const { locale } = await params
   setRequestLocale(locale)
+  const posts = await getRecentPosts(toLocale(locale))
 
   return (
     <>
       <Hero />
       <Timeline />
+      <Writing posts={posts} />
       <Projects />
       <Stack />
       <Contact />

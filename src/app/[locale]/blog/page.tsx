@@ -1,9 +1,9 @@
-import { useTranslations } from "next-intl"
-import { setRequestLocale, getTranslations } from "next-intl/server"
 import type { Metadata } from "next"
-import { Link } from "@/i18n/navigation"
-import { getAllPosts } from "@/lib/blog"
-import { pageMetadata } from "@/lib/seo"
+import { useTranslations } from "next-intl"
+import { getTranslations, setRequestLocale } from "next-intl/server"
+import { PostList } from "@/components/post-list"
+import { getAllPosts, type Post } from "@/lib/blog"
+import { pageMetadata, toLocale } from "@/lib/seo"
 
 export async function generateMetadata({
   params,
@@ -29,60 +29,27 @@ export default async function BlogIndexPage({
   const { locale } = await params
   setRequestLocale(locale)
 
-  const posts = await getAllPosts()
+  const posts = await getAllPosts(toLocale(locale))
 
   return <BlogList posts={posts} />
 }
 
-function BlogList({
-  posts,
-}: {
-  posts: Awaited<ReturnType<typeof getAllPosts>>
-}) {
+function BlogList({ posts }: { posts: Post[] }) {
   const t = useTranslations("blog")
 
   return (
-    <section className="py-20 md:py-28">
+    <section className="py-10 sm:py-16">
       <header className="mb-10">
-        <p className="mb-3 font-mono text-xs uppercase tracking-widest text-muted-foreground">
-          {t("title")}
-        </p>
-        <h1 className="text-balance text-3xl font-medium tracking-tight md:text-4xl">
+        <h1 className="text-4xl font-medium tracking-tight">{t("title")}</h1>
+        <p className="mt-3 text-pretty text-muted-foreground">
           {t("description")}
-        </h1>
+        </p>
       </header>
 
       {posts.length === 0 ? (
         <p className="text-sm text-muted-foreground">{t("empty")}</p>
       ) : (
-        <ul className="flex flex-col">
-          {posts.map((post) => (
-            <li
-              key={post.slug}
-              className="group border-b border-border/60 last:border-b-0"
-            >
-              <Link
-                href={`/blog/${post.slug}`}
-                className="flex flex-col gap-1.5 py-5 transition-colors"
-              >
-                <p className="font-mono text-xs uppercase tracking-widest text-muted-foreground">
-                  {new Date(post.publishedAt).toLocaleDateString(undefined, {
-                    year: "numeric",
-                    month: "short",
-                    day: "numeric",
-                    timeZone: "UTC",
-                  })}
-                </p>
-                <h2 className="text-base font-medium tracking-tight text-foreground transition-opacity group-hover:opacity-80">
-                  {post.title}
-                </h2>
-                <p className="text-sm text-muted-foreground">
-                  {post.description}
-                </p>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <PostList posts={posts} headingLevel="h2" />
       )}
     </section>
   )

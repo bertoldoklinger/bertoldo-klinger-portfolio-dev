@@ -21,6 +21,29 @@ pnpm build
 pnpm start
 ```
 
+## Publicar um post
+
+Create `content/posts/my-post.mdx` in English. The file name is the address
+(`/blog/my-post`).
+
+```mdx
+---
+title: "My post"
+description: "One sentence shown in lists and link previews."
+publishedAt: "2027-01-15"
+draft: false
+---
+
+Post body in Markdown or MDX.
+```
+
+A translation is optional: add `content/posts/my-post.pt.mdx` with the same
+header fields. The date always comes from the English file. Without a
+translation, `/pt/blog/my-post` shows the English text with a notice.
+
+`draft: true` keeps a file unpublished. A missing title, description or date
+fails the build and names the file. Push the file to publish it.
+
 ## Conventions
 
 See [.cursorrules](.cursorrules) for the full set of rules. In short:
@@ -45,7 +68,7 @@ src/
     sitemap.ts
     robots.ts
   components/
-    sections/           # hero, timeline, projects, stack, contact
+    sections/           # hero, timeline, writing, projects, stack, contact
     providers/          # theme + command palette
     ui/                 # shadcn primitives
   i18n/                 # routing, navigation, request config

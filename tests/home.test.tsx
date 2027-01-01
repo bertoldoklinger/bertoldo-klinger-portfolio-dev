@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest"
 import en from "../messages/en.json"
 import { Hero } from "@/components/sections/hero"
 import { Timeline } from "@/components/sections/timeline"
+import { Writing } from "@/components/sections/writing"
 
 function render(node: ReactNode) {
   return renderToStaticMarkup(
@@ -41,5 +42,11 @@ describe("página inicial", () => {
       "EMSERH",
       "R2 Tecnologia",
     ])
+  })
+})
+
+describe("artigos recentes", () => {
+  it("some quando não há posts", () => {
+    expect(render(<Writing posts={[]} />)).toBe("")
   })
 })

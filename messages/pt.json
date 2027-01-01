@@ -73,11 +73,13 @@
     }
   },
   "blog": {
-    "title": "Escritos",
+    "title": "Artigos",
     "description": "Notas sobre engenharia, sistemas distribuídos e ofício.",
     "empty": "Nada por aqui ainda. Volte em breve.",
-    "backToBlog": "Voltar pra escritos",
-    "publishedOn": "Publicado em"
+    "backToBlog": "Voltar para artigos",
+    "publishedOn": "Publicado em",
+    "seeAll": "Ver todos",
+    "languageNotice": "Este post está em inglês."
   },
   "footer": {
     "rights": "Todos os direitos reservados."

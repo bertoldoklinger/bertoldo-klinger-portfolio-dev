@@ -18,3 +18,16 @@ export function formatMonthYear(iso: string, locale: string): string {
     timeZone: "UTC",
   }).format(date)
 }
+
+export function formatDate(
+  iso: string,
+  locale: string,
+  month: "short" | "long" = "short",
+): string {
+  return new Intl.DateTimeFormat(locale, {
+    year: "numeric",
+    month,
+    day: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(iso))
+}

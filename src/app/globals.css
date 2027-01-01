@@ -157,7 +157,7 @@
     --tw-prose-links: var(--foreground);
     --tw-prose-bold: var(--foreground);
     --tw-prose-counters: var(--muted-foreground);
-    --tw-prose-bullets: oklch(1 0 0 / 0.25);
+    --tw-prose-bullets: var(--muted-foreground);
     --tw-prose-hr: var(--border);
     --tw-prose-quotes: var(--foreground);
     --tw-prose-quote-borders: var(--border);
