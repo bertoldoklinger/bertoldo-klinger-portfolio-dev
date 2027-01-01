@@ -3,6 +3,7 @@ import { setRequestLocale, getTranslations } from "next-intl/server"
 import type { Metadata } from "next"
 import { Link } from "@/i18n/navigation"
 import { getAllPosts } from "@/lib/blog"
+import { pageMetadata } from "@/lib/seo"
 
 export async function generateMetadata({
   params,
@@ -11,9 +12,12 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params
   const t = await getTranslations({ locale, namespace: "blog" })
+  const title = t("title")
+  const description = t("description")
   return {
-    title: t("title"),
-    description: t("description"),
+    title,
+    description,
+    ...pageMetadata(locale, "/blog", { title, description }),
   }
 }
 

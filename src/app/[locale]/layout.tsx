@@ -42,21 +42,6 @@ export async function generateMetadata({
       template: `%s — ${site.name}`,
     },
     description: t("description"),
-    alternates: {
-      canonical: "/",
-      languages: {
-        en: "/",
-        pt: "/pt",
-      },
-    },
-    openGraph: {
-      type: "website",
-      locale,
-      url: site.url,
-      title: t("title"),
-      description: t("description"),
-      siteName: site.name,
-    },
     twitter: {
       card: "summary_large_image",
       title: t("title"),

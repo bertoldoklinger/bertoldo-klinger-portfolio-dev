@@ -5,6 +5,7 @@ import { notFound } from "next/navigation"
 import { MDXRemote } from "next-mdx-remote-client/rsc"
 import { Link } from "@/i18n/navigation"
 import { getAllPosts, getPostBySlug } from "@/lib/blog"
+import { pageMetadata } from "@/lib/seo"
 
 export async function generateStaticParams() {
   const posts = await getAllPosts()
@@ -16,12 +17,13 @@ export async function generateMetadata({
 }: {
   params: Promise<{ locale: string; slug: string }>
 }): Promise<Metadata> {
-  const { slug } = await params
+  const { locale, slug } = await params
   const post = await getPostBySlug(slug)
   if (!post) return {}
   return {
     title: post.title,
     description: post.description,
+    ...pageMetadata(locale, `/blog/${post.slug}`, post),
   }
 }
 
