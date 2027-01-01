@@ -67,7 +67,7 @@ export default async function OpenGraphImage({
             lineHeight: 1.3,
           }}
         >
-          <span style={{ color: "#ffffff" }}>{t("title")}</span> · {t("tagline")}
+          {t("title")}
         </div>
       </div>
 

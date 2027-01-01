@@ -67,9 +67,7 @@ export function Hero() {
       </h1>
 
       <p className="mt-6 max-w-xl text-balance text-lg leading-snug text-muted-foreground md:text-xl">
-        <span className="text-foreground">{t("title")}.</span>{" "}
-        {t("tagline")}{" "}
-        <span className="text-foreground/80">{t("remoteFrom")}.</span>
+        <span className="text-foreground">{t("title")}</span>
       </p>
 
       <div className="mt-10 flex flex-wrap items-center gap-3 text-sm">

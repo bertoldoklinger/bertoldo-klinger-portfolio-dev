@@ -148,6 +148,10 @@ function TimelineItem({
         )}
       </p>
 
+      <p className="mt-2 text-pretty text-sm leading-relaxed text-muted-foreground">
+        {currentLocale === "pt" ? entry.summary.pt : entry.summary.en}
+      </p>
+
       {entry.stack.length > 0 && (
         <ul className="mt-3 flex flex-wrap gap-1.5">
           {entry.stack.map((tech) => (

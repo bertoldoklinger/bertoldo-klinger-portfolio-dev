@@ -9,7 +9,9 @@ export function About() {
       <p className="text-pretty text-base leading-relaxed text-muted-foreground">
         {t("body")}
       </p>
-      <p className="mt-4 text-sm text-foreground">{t("highlight")}</p>
+      <p className="mt-4 text-pretty text-base leading-relaxed text-muted-foreground">
+        {t("focus")}
+      </p>
     </Section>
   )
 }

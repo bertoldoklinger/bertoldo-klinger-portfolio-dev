@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Bertoldo Klinger — Software Engineer",
-    "description": "Software engineer focused on building scalable web systems and resilient distributed services on AWS. Currently at CarltonOne, remote from Brazil."
+    "description": "I build payment systems that keep working when the services around them fail."
   },
   "nav": {
     "home": "Home",
@@ -13,19 +13,17 @@
   },
   "hero": {
     "name": "Bertoldo Klinger",
-    "title": "Software Engineer",
-    "tagline": "Building reliable distributed systems and product UIs.",
+    "title": "Software Engineer at CarltonOne",
     "currentlyAt": "Currently at",
     "company": "CarltonOne",
-    "remoteFrom": "Remote from Brazil",
     "primaryCta": "Get in touch",
     "secondaryCta": "View work"
   },
   "about": {
     "eyebrow": "About",
     "heading": "Engineer focused on reliability and pace.",
-    "body": "I build scalable web systems and resilient distributed services on AWS — TypeScript, NestJS, Postgres, Redis — with observability (OpenTelemetry, SigNoz) and resilience patterns (circuit breakers, retries) baked in. I leverage modern AI-assisted dev workflows (Cursor, Claude Code, MCP) to ship faster without compromising architectural integrity.",
-    "highlight": "Recent work contributed to a historical NPS of 79."
+    "body": "I build payment systems that keep working when the services around them fail. At CarltonOne, I work on the payment orchestration behind a global rewards platform, mostly with TypeScript, NestJS and Kafka.",
+    "focus": "I write here about software architecture, reliability and building with AI tools. I work remotely from São Luís, Brazil."
   },
   "timeline": {
     "eyebrow": "Career",
@@ -52,6 +50,7 @@
     "groups": {
       "languages": "Languages",
       "backend": "Backend",
+      "frontend": "Frontend",
       "cloud": "Cloud & DevOps",
       "data": "Data",
       "observability": "Observability & resilience",

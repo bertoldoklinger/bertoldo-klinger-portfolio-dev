@@ -2,6 +2,7 @@ export type StackGroup = {
   id:
     | "languages"
     | "backend"
+    | "frontend"
     | "cloud"
     | "data"
     | "observability"
@@ -21,12 +22,16 @@ export const stack: StackGroup[] = [
     items: ["Node.js", "NestJS", "REST", "Microservices", "Kafka", "RabbitMQ"],
   },
   {
+    id: "frontend",
+    items: ["Vue.js"],
+  },
+  {
     id: "cloud",
-    items: ["AWS (EKS, Lambda, S3)", "Docker", "CI/CD", "IaC", "Vercel"],
+    items: ["AWS (EKS, Lambda, S3)", "Kubernetes", "Docker", "CI/CD", "IaC", "Vercel"],
   },
   {
     id: "data",
-    items: ["PostgreSQL", "Redis", "MongoDB"],
+    items: ["PostgreSQL", "MySQL", "Redis", "MongoDB"],
   },
   {
     id: "observability",
@@ -50,7 +55,6 @@ export const stack: StackGroup[] = [
     id: "certifications",
     items: [
       "AWS Certified Cloud Practitioner",
-      "Datadog: Intro to Observability",
       "EF SET C2 — English",
     ],
   },

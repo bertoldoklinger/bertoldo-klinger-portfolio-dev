@@ -15,6 +15,11 @@ export type ExperienceEntry = {
   orgUrl?: string
   locationKey: LocationKey
   remote: boolean
+  summary: {
+    en: string
+    pt: string
+  }
+  featured: boolean
   stack: string[]
 }
 
@@ -29,7 +34,12 @@ export const experience: ExperienceEntry[] = [
     orgUrl: "https://www.carltonone.com",
     locationKey: "ontarioCanada",
     remote: true,
-    stack: ["TypeScript", "NestJS", "AWS", "PostgreSQL"],
+    summary: {
+      en: "Payment orchestration across international gateways, with hosted and embedded checkout. I work on transaction routing, fault tolerance and event-driven integrations.",
+      pt: "Orquestração de pagamentos entre gateways internacionais, com checkout hospedado e embutido. Trabalho com roteamento de transações, tolerância a falhas e integrações orientadas a eventos.",
+    },
+    featured: true,
+    stack: ["TypeScript", "NestJS", "Vue.js", "MySQL", "Redis", "Kafka", "Kubernetes", "Datadog"],
   },
   {
     id: "sanar",
@@ -41,7 +51,12 @@ export const experience: ExperienceEntry[] = [
     orgUrl: "https://www.sanarsaude.com",
     locationKey: "brazil",
     remote: true,
-    stack: ["TypeScript", "Node.js", "AI dev workflows", "Cursor"],
+    summary: {
+      en: "Primary backend engineer for SanarFlix, a streaming platform for healthcare students. I built the backend for student performance metrics, reworked account synchronization, wrote the error-handling standard and set up distributed tracing.",
+      pt: "Principal engenheiro backend do SanarFlix, plataforma de streaming para estudantes da saúde. Construí o backend das métricas de desempenho dos alunos, refiz a sincronização de contas, escrevi o padrão de tratamento de erros e implantei o rastreamento distribuído.",
+    },
+    featured: true,
+    stack: ["TypeScript", "NestJS", "AWS (EKS)", "Redis", "MongoDB", "PostgreSQL", "OpenTelemetry", "SigNoz"],
   },
   {
     id: "emserh",
@@ -52,7 +67,12 @@ export const experience: ExperienceEntry[] = [
     org: "EMSERH",
     locationKey: "saoLuisBrazil",
     remote: false,
-    stack: ["Next.js", "Node.js", "PostgreSQL", "Docker", "Jest"],
+    summary: {
+      en: "Hiring and budget control systems for Maranhão's public hospital services company, plus its infrastructure migration and CI/CD.",
+      pt: "Sistemas de controle de contratações e orçamento para a empresa pública de serviços hospitalares do Maranhão, além da migração da infraestrutura e do CI/CD.",
+    },
+    featured: false,
+    stack: ["TypeScript", "NestJS", "Next.js", "PostgreSQL", "Keycloak", "Docker"],
   },
   {
     id: "r2-tecnologia",
@@ -63,6 +83,11 @@ export const experience: ExperienceEntry[] = [
     org: "R2 Tecnologia",
     locationKey: "brazil",
     remote: true,
-    stack: ["WordPress", "JavaScript", "CSS", "PHP"],
+    summary: {
+      en: "Lead management and registration features, and a move from WordPress to React.",
+      pt: "Funcionalidades de gestão de leads e cadastro, e a migração de WordPress para React.",
+    },
+    featured: false,
+    stack: ["React", "Node.js", "MySQL", "WordPress"],
   },
 ]

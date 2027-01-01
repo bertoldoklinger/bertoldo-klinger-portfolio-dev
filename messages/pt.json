@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Bertoldo Klinger — Engenheiro de Software",
-    "description": "Engenheiro de software focado em construir sistemas web escaláveis e serviços distribuídos resilientes na AWS. Atualmente na CarltonOne, remoto do Brasil."
+    "description": "Construo sistemas de pagamento que continuam funcionando quando os serviços ao redor falham."
   },
   "nav": {
     "home": "Início",
@@ -13,19 +13,17 @@
   },
   "hero": {
     "name": "Bertoldo Klinger",
-    "title": "Engenheiro de Software",
-    "tagline": "Construindo sistemas distribuídos confiáveis e interfaces de produto.",
+    "title": "Engenheiro de Software na CarltonOne",
     "currentlyAt": "Atualmente na",
     "company": "CarltonOne",
-    "remoteFrom": "Remoto do Brasil",
     "primaryCta": "Falar comigo",
     "secondaryCta": "Ver trabalhos"
   },
   "about": {
     "eyebrow": "Sobre",
     "heading": "Engenheiro focado em confiabilidade e ritmo.",
-    "body": "Construo sistemas web escaláveis e serviços distribuídos resilientes na AWS — TypeScript, NestJS, Postgres, Redis — com observabilidade (OpenTelemetry, SigNoz) e padrões de resiliência (circuit breakers, retries) incorporados. Aplico fluxos de desenvolvimento assistido por IA (Cursor, Claude Code, MCP) pra entregar mais rápido sem comprometer a integridade arquitetural.",
-    "highlight": "Contribuições recentes ajudaram a alcançar um NPS histórico de 79."
+    "body": "Construo sistemas de pagamento que continuam funcionando quando os serviços ao redor falham. Na CarltonOne, trabalho na orquestração de pagamentos de uma plataforma global de recompensas, principalmente com TypeScript, NestJS e Kafka.",
+    "focus": "Escrevo aqui sobre arquitetura de software, confiabilidade e desenvolvimento com ferramentas de IA. Trabalho remotamente de São Luís, Brasil."
   },
   "timeline": {
     "eyebrow": "Carreira",
@@ -52,6 +50,7 @@
     "groups": {
       "languages": "Linguagens",
       "backend": "Backend",
+      "frontend": "Frontend",
       "cloud": "Cloud & DevOps",
       "data": "Dados",
       "observability": "Observabilidade & resiliência",

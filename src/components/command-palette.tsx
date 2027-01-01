@@ -27,6 +27,7 @@ import {
 import { useCommandPalette } from "@/components/providers/command-palette-provider"
 import { usePathname, useRouter } from "@/i18n/navigation"
 import type { Locale } from "@/i18n/routing"
+import { hasProjects, projects } from "@/lib/data/projects"
 import { site } from "@/lib/data/site"
 
 export function CommandPalette() {
@@ -89,23 +90,25 @@ export function CommandPalette() {
             <Pencil className="size-4" />
             <span>{t("items.blog")}</span>
           </CommandItem>
-          <CommandItem
-            value="projects work"
-            onSelect={() =>
-              runCommand(() => {
-                if (pathname === "/") {
-                  document
-                    .getElementById("projects")
-                    ?.scrollIntoView({ behavior: "smooth", block: "start" })
-                } else {
-                  router.push("/#projects")
-                }
-              })
-            }
-          >
-            <ArrowRight className="size-4" />
-            <span>{t("items.projects")}</span>
-          </CommandItem>
+          {hasProjects(projects) && (
+            <CommandItem
+              value="projects work"
+              onSelect={() =>
+                runCommand(() => {
+                  if (pathname === "/") {
+                    document
+                      .getElementById("projects")
+                      ?.scrollIntoView({ behavior: "smooth", block: "start" })
+                  } else {
+                    router.push("/#projects")
+                  }
+                })
+              }
+            >
+              <ArrowRight className="size-4" />
+              <span>{t("items.projects")}</span>
+            </CommandItem>
+          )}
         </CommandGroup>
 
         <CommandSeparator />
