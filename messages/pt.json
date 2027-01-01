@@ -29,6 +29,9 @@
   "projects": {
     "heading": "Projetos"
   },
+  "books": {
+    "heading": "Livros"
+  },
   "stack": {
     "heading": "Stack e certificações",
     "groups": {

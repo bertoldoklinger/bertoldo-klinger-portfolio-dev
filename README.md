@@ -68,12 +68,12 @@ src/
     sitemap.ts
     robots.ts
   components/
-    sections/           # hero, timeline, writing, projects, stack, contact
+    sections/           # hero, timeline, writing, books, projects, stack, contact
     providers/          # theme + command palette
     ui/                 # shadcn primitives
   i18n/                 # routing, navigation, request config
   lib/
-    data/               # site, experience, projects, stack
+    data/               # site, experience, projects, stack, books
     blog.ts
     utils.ts
   middleware.ts         # next-intl routing
